@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GOCHI AI</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:linear-gradient(135deg,#f5ede3,#ffffff);
+  text-align:center;
+}
+
+.nav{
+  display:flex;
+  justify-content:space-between;
+  padding:20px 40px;
+  background:white;
+  box-shadow:0 2px 10px rgba(0,0,0,0.05);
+}
+
+.hero{
+  padding:100px 20px;
+}
+
+button{
+  padding:12px 25px;
+  margin:10px;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.primary{
+  background:#8B5E3C;
+  color:white;
+}
+
+.secondary{
+  background:#eee;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="nav">
+  <h2>GOCHI AI</h2>
+  <div>
+    <button class="secondary">Login</button>
+    <button class="primary" onclick="window.location.href='app.html'">Open App</button>
+  </div>
+</div>
+
+<div class="hero">
+  <h1>Upload Drawings. Get Accurate Quantities.</h1>
+  <p>AI-powered quantity estimation from PDF, CAD & construction drawings.</p>
+
+  <button class="primary" onclick="window.location.href='app.html'">Start Now</button>
+  <button class="secondary">Try Demo</button>
+</div>
+
+</body>
+</html>
